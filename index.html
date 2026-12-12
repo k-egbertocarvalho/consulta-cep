@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Consulta de CEP</h1>
+
+    <p>
+        Insira seu CEP: <input type="text" id="inpTxt">
+        <button id="btnConsult">Buscar</button>
+        <button id="btnLimp">Limpar</button>
+    </p>
+
+    <div class="resultado">
+        <p id="pRua">Rua:</p>
+        <p id="pBairro">Bairro:</p>
+        <p id="pCidade">Cidade:</p>
+        <p id="pEstado">Estado:</p>
+    </div>
+
+    <link rel="stylesheet" href="./style.css">
+    <script src="https://cdn.jsdelivr.net/npm/axios@1.7.9/dist/axios.min.js"></script>
+    <script src="./src/script.js"></script>
+</body>
+</html>
